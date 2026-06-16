@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+:root {
+    --body-background: rgb(7, 141, 134);
+    --form-background: #fff;
+
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: var(--body-background);
+}
+
+.form-container {
+    width: 100%;
+    max-width: 400px;
+    background: var(--form-background);
+    padding: 10px;
+    margin: 20px;
+    border-radius: 20px;
+    text-align: center;
+
+}
+
+.form-container h2 {
+    margin: 10px 0;
+    font-size: 30px;
+}
+
+.form-container .login-form {
+    display: flex;
+    padding: 20px;
+    flex-direction: column;
+}
+
+.login-form input {
+    padding: 10px;
+    border: none;
+    border-radius: 7px;
+    margin-bottom: 20px;
+    outline: none;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+}
+
+.login-form input:focus {
+    box-shadow: 0 0 0 3px rgba(7, 141, 134, .3);
+}
+
+
+.login-form .password {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.login-form .password a {
+    color: var(--body-background);
+    text-decoration: none;
+
+}
+
+.login-form .login-button {
+    padding: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    color: #fff;
+    background: var(--body-background);
+    border: none;
+    outline: none;
+    border-radius: 7px;
+    letter-spacing: 1px;
+    transition: opacity 0.2s ease;
+
+}
+
+.login-form .login-button:hover {
+    opacity: 0.8;
+}
+
+.login-form .account {
+    margin-top: 20px;
+    color: #333;
+}
+
+.account label {
+    color: var(--body-background);
+    cursor: pointer;
+    text-decoration: underline;
+    transition: 0.3s;
+}
+
+.account label:hover {
+    opacity: .8;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+.signup-box {
+    display: none;
+}
+
+#signup:checked~.signup-box {
+    display: block;
+}
+
+#signup:checked~.login-box {
+    display: none;
+}
+
+#login:checked~.login-box {
+    display: block;
+}
